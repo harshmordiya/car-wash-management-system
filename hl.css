@@ -1,0 +1,18 @@
+body
+{
+    background-image: url('pic4.jpeg');
+    background-color: silver;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.container {
+    background-color: white;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2) ;
+    border-radius: 20px;
+    padding: 5px;
+    width: 300px;
+    margin: 100px auto ;
+}
